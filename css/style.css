@@ -1,0 +1,280 @@
+/*common css start*/
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Playfair Display", serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #626262;
+}
+
+/*img width 100%*/
+.width_100 {
+    width: 100%;
+}
+
+/*text decoration */
+a {
+    text-decoration: none;
+    color: #626262;
+}
+
+/*li style*/
+ul li {
+    list-style: none;
+    float: left;
+    margin: 0 50px;
+}
+
+ul li:first-child {
+    margin-left: 0;
+}
+
+ul li:last-child {
+    margin-right: 0;
+}
+
+/*common css end*/
+/*header start*/
+header {
+    padding: 50px 0;
+    /*    border: 1px solid;*/
+}
+
+.container {
+    max-width: 90%;
+    margin: 0 auto;
+    overflow: hidden;
+    /*    border: 2px solid red;*/
+}
+
+.logo {
+    max-width: 12%;
+    float: left;
+    /*    border: 1px solid;*/
+}
+
+.logo a {}
+
+.logo a img {}
+
+.menu {
+    max-width: 85%;
+    float: right;
+    /*    border: 1px solid yellow;*/
+}
+
+.menu ul {
+    margin-top: 4px;
+}
+
+.menu ul li {}
+
+.menu ul li a {
+    text-transform: uppercase;
+    border-bottom: 2px solid transparent;
+    transition: 0.33s linear;
+}
+
+.menu ul li a:hover {
+    color: #000;
+    border-bottom: 2px solid #626262;
+
+}
+
+/*header end*/
+/*banner start*/
+.banner {}
+
+/*banner end*/
+/*photodiary start*/
+.photodiary {
+    padding: 100px 0 100px;
+    /*    border: 2px solid;*/
+}
+
+.wrapper {
+    max-width: 80%;
+    margin: 0 auto;
+    overflow: hidden;
+    /*    border: 2px solid yellow;*/
+}
+
+.wrapper .light_text {
+    margin: 0;
+    font-family: "Ubuntu", sans-serif;
+    text-transform: uppercase;
+    font-weight: 300;
+}
+
+.wrapper .title_text {
+    margin: 20px 0 30px;
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.wrapper .p_text {
+    margin: 0 0 50px;
+    line-height: 24px;
+}
+
+.wrapper .link_text {
+    /*    margin-top: 50px;*/
+}
+
+/*photodiary end*/
+/*blog start*/
+.blog {
+    padding: 0 0 50px;
+    /*    border: 2px solid green;*/
+}
+
+.single_blog {
+    max-width: 47%;
+    box-sizing: border-box;
+    float: left;
+    /*    border: 2px solid red;*/
+}
+
+.single_blog:nth-child(even) {
+    margin-left: 6%;
+}
+
+.single_blog .blog_img {
+    margin-bottom: 30px;
+}
+
+.single_blog .blog_text {}
+
+/*blog end*/
+/*newsletter start*/
+.newsletter {
+    background-color: #f0f0f0;
+    padding: 70px 0;
+    text-align: center;
+    margin-bottom: 0px;
+    /*    border: 2px solid yellow;*/
+}
+
+.sign_up {}
+
+.newsletter .title_text {
+    margin: 0;
+    margin-bottom: 70px;
+    color: #333333;
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.sign_up .signup_form {
+    position: relative;
+    width: 400px;
+    margin: 0 auto;
+    /*    border: 2px solid yellow;*/
+}
+
+.sign_up .signup_form input {
+    /*    outline: 0;*/
+    width: 385px;
+    height: 45px;
+    border: none;
+    border-bottom: 2px solid #000;
+    font-family: "Playfair Display", serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #626262;
+    background-color: transparent;
+
+}
+
+.sign_up .signup_form input:focus {
+    outline: 0;
+}
+
+.sign_up .signup_form button {
+    position: absolute;
+    top: 25px;
+    right: 0;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.sign_up .signup_form button:focus {
+    outline: 0;
+}
+
+.sign_up .signup_form button img {}
+
+/*newsletter end*/
+/*blog2 start*/
+.blog2 {
+    padding: 100px 0 0;
+    /*    border: 2px solid yellow;*/
+}
+
+.btn {
+    padding: 20px 30px;
+    font-size: 20px;
+    transition: 0.33s linear;
+    color: #626262;
+    background-color: white;
+    border: 2px solid #626262;
+    margin: 50px 0 50px;
+    cursor: pointer;
+
+}
+
+.btn:hover {
+    background-color: #626262;
+    color: white;
+}
+
+/*blog2 end*/
+/*footer start*/
+footer {
+    background-color: #f0f0f0;
+    padding: 20px 0;
+    font-size: 20px;
+    /*    border: 2px solid red;*/
+}
+
+.left_footer {
+    width: 45%;
+    float: left;
+    /*    border: 2px solid red;*/
+}
+
+.left_footer ul {
+    padding-left: 0;
+    /*    border: 2px solid yellow;*/
+}
+
+.left_footer ul li {}
+
+.left_footer ul li a {}
+
+.right_footer {
+    width: 50%;
+    float: right;
+    /*    border: 2px solid green;*/
+}
+
+.right_footer ul {
+    float: right;
+}
+
+.right_footer ul li {
+    margin: 0 10px;
+}
+
+.right_footer ul li:last-child {
+    margin-right: 0;
+}
+
+.right_footer ul li a {}
+
+.right_footer ul li a img {}
+
+/*footer end*/
