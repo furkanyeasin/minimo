@@ -152,7 +152,9 @@ header {
 .single_blog .blog_img {
     margin-bottom: 30px;
 }
-
+.single_blog .blog_img:hover {
+    opacity: 0.7;
+}
 .single_blog .blog_text {}
 
 /*blog end*/
@@ -290,6 +292,7 @@ footer {
 .right_footer ul li a img {}
 
 /*footer end*/
+
 
 
 
