@@ -1,5 +1,8 @@
 /*common css start*/
-
+::{
+    color: #fff;
+    background-color: #626262;
+}
 body {
     margin: 0;
     padding: 0;
@@ -282,5 +285,6 @@ footer {
 .right_footer ul li a img {}
 
 /*footer end*/
+
 
 
