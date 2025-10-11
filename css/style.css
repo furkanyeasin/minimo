@@ -1,7 +1,7 @@
 /*common css start*/
-::selection{
-    color: #fff;
+::selection {
     background-color: #626262;
+    color: white;
 }
 body {
     margin: 0;
@@ -285,6 +285,7 @@ footer {
 .right_footer ul li a img {}
 
 /*footer end*/
+
 
 
 
